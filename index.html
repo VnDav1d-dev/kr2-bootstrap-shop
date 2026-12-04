@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная — СтройФорма</title>
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container"><a class="navbar-brand fw-bold" href="index.html">▦ СТРОЙФОРМА</a><button
+                    class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link " href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link " href="product.html">Товар</a></li>
+                        <li class="nav-item"><a class="nav-link " href="order.html">Заявка</a></li>
+                        <li class="nav-item"><a class="nav-link " href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="flex-grow-1">
+        <section class="hero py-5">
+            <div class="container py-lg-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-7"><span class="text-uppercase small fw-bold">СтройФорма / материалы для
+                            больших идей</span>
+                        <h1 class="display-3 fw-bold mt-3">Строим основу<br>ваших идей.</h1>
+                        <p class="lead">Материалы для строительства, ремонта и отделки в одном каталоге.</p><a
+                            href="catalog.html" class="btn btn-light btn-lg">Открыть каталог</a>
+                    </div>
+                    <div class="col-12 col-lg-5"><img src="images/brick.svg" class="img-fluid rounded-4 w-100"
+                            alt="Строительные материалы"></div>
+                </div>
+            </div>
+        </section>
+        <section class="container py-5">
+            <h2 class="mb-4">Почему СтройФорма</h2>
+            <div class="row g-3">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 p-4">
+                        <h3 class="h5">01 / Ассортимент</h3>
+                        <p class="mb-0">Материалы для разных этапов ремонта.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 p-4">
+                        <h3 class="h5">02 / Подбор</h3>
+                        <p class="mb-0">Удобный поиск по категориям.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 p-4">
+                        <h3 class="h5">03 / Заявка</h3>
+                        <p class="mb-0">Выбор количества и расчёт стоимости.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container">
+            <h2 class="mb-4">Популярные товары</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Сухие смеси" data-price="490"
+                    data-name="Цемент М500">
+                    <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/cement.svg"
+                            alt="Цемент М500">
+                        <div class="card-body d-flex flex-column">
+                            <div class="mb-2"><span class="badge text-bg-success">Сухие смеси</span> <span
+                                    class="badge text-bg-warning">Хит</span></div>
+                            <h2 class="h5 card-title">Цемент М500</h2>
+                            <p class="card-text text-secondary">Связующее для строительных растворов</p>
+                            <p class="mt-auto"><strong class="fs-4">490 ₽</strong> <small>/ мешок 50 кг</small></p><a
+                                class="btn btn-outline-success" href="product.html?id=cement">Подробнее</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Стены и фасады" data-price="68"
+                    data-name="Кирпич облицовочный">
+                    <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/brick.svg"
+                            alt="Кирпич облицовочный">
+                        <div class="card-body d-flex flex-column">
+                            <div class="mb-2"><span class="badge text-bg-success">Стены и фасады</span> </div>
+                            <h2 class="h5 card-title">Кирпич облицовочный</h2>
+                            <p class="card-text text-secondary">Керамический материал для фасадов</p>
+                            <p class="mt-auto"><strong class="fs-4">68 ₽</strong> <small>/ шт.</small></p><a
+                                class="btn btn-outline-success" href="product.html?id=brick">Подробнее</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Отделка" data-price="1890"
+                    data-name="Краска интерьерная">
+                    <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/paint.svg"
+                            alt="Краска интерьерная">
+                        <div class="card-body d-flex flex-column">
+                            <div class="mb-2"><span class="badge text-bg-success">Отделка</span> <span
+                                    class="badge text-bg-warning">Новинка</span></div>
+                            <h2 class="h5 card-title">Краска интерьерная</h2>
+                            <p class="card-text text-secondary">Матовая краска для внутренних работ</p>
+                            <p class="mt-auto"><strong class="fs-4">1 890 ₽</strong> <small>/ ведро 9 л</small></p><a
+                                class="btn btn-outline-success" href="product.html?id=paint">Подробнее</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="mt-4"><button class="btn btn-outline-success" data-bs-toggle="modal"
+                    data-bs-target="#consultation">Консультация</button></div>
+        </section>
+    </main>
+    <footer class="mt-5 py-4">
+        <div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 СтройФорма · Учебный
+                проект</span><a href="contacts.html">Контакты и доставка</a></div>
+    </footer>
+    <div class="modal fade" id="consultation" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="modalTitle">Консультация</h2><button class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">Укажите необходимый материал и объём в форме заявки.</div>
+                <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button><a
+                        class="btn btn-success" href="order.html">К заявке</a></div>
+            </div>
+        </div>
+    </div>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

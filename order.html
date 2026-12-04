@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заявка — СтройФорма</title>
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container"><a class="navbar-brand fw-bold" href="index.html">▦ СТРОЙФОРМА</a><button
+                    class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link " href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link " href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link " href="product.html">Товар</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="order.html">Заявка</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link " href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="flex-grow-1">
+        <section class="container py-5">
+            <h1>Оформление заявки</h1>
+            <div class="alert alert-info">Учебная форма: данные не отправляются на сервер.</div>
+            <div class="row g-4">
+                <div class="col-12 col-lg-8">
+                    <form id="orderForm" class="card p-4">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6"><label for="name" class="form-label">Имя</label><input
+                                    id="name" name="name" class="form-control" required></div>
+                            <div class="col-12 col-md-6"><label for="email" class="form-label">E-mail</label><input
+                                    id="email" name="email" type="email" class="form-control" required></div>
+                            <div class="col-12"><label for="phone" class="form-label">Телефон (10 цифр после +7)</label>
+                                <div class="input-group"><span class="input-group-text">+7</span><input id="phone"
+                                        name="phone" type="tel" class="form-control" pattern="[0-9]{10}" required></div>
+                            </div>
+                            <div class="col-12 col-md-8"><label for="item" class="form-label">Товар</label><select
+                                    id="item" name="item" class="form-select" required>
+                                    <option value="cement">Цемент М500</option>
+                                    <option value="brick">Кирпич облицовочный</option>
+                                    <option value="paint">Краска интерьерная</option>
+                                    <option value="wood">Доска строганая</option>
+                                    <option value="tile">Плитка керамогранит</option>
+                                    <option value="insulation">Утеплитель базальтовый</option>
+                                    <option value="plaster">Штукатурка гипсовая</option>
+                                    <option value="screws">Саморезы универсальные</option>
+                                </select></div>
+                            <div class="col-12 col-md-4"><label for="qty" class="form-label">Количество</label><input
+                                    id="qty" name="qty" type="number" min="1" max="10000" value="1" class="form-control"
+                                    required></div>
+                            <div class="col-12"><label for="comment" class="form-label">Комментарий</label><textarea
+                                    id="comment" name="comment" class="form-control" rows="3"></textarea></div>
+                            <div class="col-12">
+                                <div class="form-check"><input id="agree" name="agree" class="form-check-input"
+                                        type="checkbox" required><label class="form-check-label" for="agree">Согласен на
+                                        обработку данных для демонстрации формы</label></div>
+                            </div>
+                            <div class="col-12"><button class="btn btn-success" type="submit">Отправить заявку</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <aside class="col-12 col-lg-4">
+                    <div class="card p-4">
+                        <h2 class="h5">Предварительный расчёт</h2>
+                        <p id="total" class="display-6" aria-live="polite">490 ₽</p>
+                        <p class="text-secondary">Без доставки</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="mt-5 py-4">
+        <div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 СтройФорма · Учебный
+                проект</span><a href="contacts.html">Контакты и доставка</a></div>
+    </footer>
+    <div class="modal fade" id="consultation" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="modalTitle">Консультация</h2><button class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">Укажите необходимый материал и объём в форме заявки.</div>
+                <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button><a
+                        class="btn btn-success" href="order.html">К заявке</a></div>
+            </div>
+        </div>
+    </div>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

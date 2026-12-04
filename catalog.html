@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог — СтройФорма</title>
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container"><a class="navbar-brand fw-bold" href="index.html">▦ СТРОЙФОРМА</a><button
+                    class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link " href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link " href="product.html">Товар</a></li>
+                        <li class="nav-item"><a class="nav-link " href="order.html">Заявка</a></li>
+                        <li class="nav-item"><a class="nav-link " href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="flex-grow-1">
+        <section class="container py-5">
+            <h1 class="display-5 fw-bold">Каталог материалов</h1>
+            <p class="text-secondary">Демонстрационные цены и ассортимент.</p>
+            <div class="row g-4">
+                <aside class="col-12 col-lg-3">
+                    <div class="card p-3"><label for="search" class="form-label">Поиск</label><input id="search"
+                            class="form-control mb-3" placeholder="Название товара"><label for="category"
+                            class="form-label">Категория</label><select id="category" class="form-select mb-3">
+                            <option value="">Все товары</option>
+                            <option>Сухие смеси</option>
+                            <option>Стены и фасады</option>
+                            <option>Отделка</option>
+                            <option>Пиломатериалы</option>
+                            <option>Изоляция</option>
+                            <option>Крепёж</option>
+                        </select><label for="sort" class="form-label">Сортировка</label><select id="sort"
+                            class="form-select mb-3">
+                            <option value="default">По умолчанию</option>
+                            <option value="asc">Сначала дешевле</option>
+                            <option value="desc">Сначала дороже</option>
+                        </select><button id="reset" class="btn btn-outline-secondary mb-3">Сбросить</button><button
+                            class="btn btn-outline-success" data-bs-toggle="modal"
+                            data-bs-target="#consultation">Консультация</button></div>
+                </aside>
+                <div class="col-12 col-lg-9">
+                    <p id="count" aria-live="polite">Найдено: 8</p>
+                    <div class="row g-3" id="products">
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Сухие смеси" data-price="490"
+                            data-name="Цемент М500">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/cement.svg"
+                                    alt="Цемент М500">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Сухие смеси</span> <span
+                                            class="badge text-bg-warning">Хит</span></div>
+                                    <h2 class="h5 card-title">Цемент М500</h2>
+                                    <p class="card-text text-secondary">Связующее для строительных растворов</p>
+                                    <p class="mt-auto"><strong class="fs-4">490 ₽</strong> <small>/ мешок 50 кг</small>
+                                    </p><a class="btn btn-outline-success" href="product.html?id=cement">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Стены и фасады"
+                            data-price="68" data-name="Кирпич облицовочный">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/brick.svg"
+                                    alt="Кирпич облицовочный">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Стены и фасады</span> </div>
+                                    <h2 class="h5 card-title">Кирпич облицовочный</h2>
+                                    <p class="card-text text-secondary">Керамический материал для фасадов</p>
+                                    <p class="mt-auto"><strong class="fs-4">68 ₽</strong> <small>/ шт.</small></p><a
+                                        class="btn btn-outline-success" href="product.html?id=brick">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Отделка" data-price="1890"
+                            data-name="Краска интерьерная">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/paint.svg"
+                                    alt="Краска интерьерная">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Отделка</span> <span
+                                            class="badge text-bg-warning">Новинка</span></div>
+                                    <h2 class="h5 card-title">Краска интерьерная</h2>
+                                    <p class="card-text text-secondary">Матовая краска для внутренних работ</p>
+                                    <p class="mt-auto"><strong class="fs-4">1 890 ₽</strong> <small>/ ведро 9 л</small>
+                                    </p><a class="btn btn-outline-success" href="product.html?id=paint">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Пиломатериалы"
+                            data-price="740" data-name="Доска строганая">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/wood.svg"
+                                    alt="Доска строганая">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Пиломатериалы</span> </div>
+                                    <h2 class="h5 card-title">Доска строганая</h2>
+                                    <p class="card-text text-secondary">Хвойная древесина для отделки</p>
+                                    <p class="mt-auto"><strong class="fs-4">740 ₽</strong> <small>/ шт. 3 м</small></p>
+                                    <a class="btn btn-outline-success" href="product.html?id=wood">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Отделка" data-price="1790"
+                            data-name="Плитка керамогранит">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/tile.svg"
+                                    alt="Плитка керамогранит">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Отделка</span> <span
+                                            class="badge text-bg-warning">Хит</span></div>
+                                    <h2 class="h5 card-title">Плитка керамогранит</h2>
+                                    <p class="card-text text-secondary">Плитка с фактурой камня</p>
+                                    <p class="mt-auto"><strong class="fs-4">1 790 ₽</strong> <small>/ м²</small></p><a
+                                        class="btn btn-outline-success" href="product.html?id=tile">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Изоляция" data-price="1350"
+                            data-name="Утеплитель базальтовый">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/insulation.svg"
+                                    alt="Утеплитель базальтовый">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Изоляция</span> </div>
+                                    <h2 class="h5 card-title">Утеплитель базальтовый</h2>
+                                    <p class="card-text text-secondary">Плиты для теплоизоляции</p>
+                                    <p class="mt-auto"><strong class="fs-4">1 350 ₽</strong> <small>/ упаковка</small>
+                                    </p><a class="btn btn-outline-success"
+                                        href="product.html?id=insulation">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Сухие смеси" data-price="420"
+                            data-name="Штукатурка гипсовая">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/plaster.svg"
+                                    alt="Штукатурка гипсовая">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Сухие смеси</span> </div>
+                                    <h2 class="h5 card-title">Штукатурка гипсовая</h2>
+                                    <p class="card-text text-secondary">Смесь для выравнивания стен</p>
+                                    <p class="mt-auto"><strong class="fs-4">420 ₽</strong> <small>/ мешок 30 кг</small>
+                                    </p><a class="btn btn-outline-success" href="product.html?id=plaster">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="Крепёж" data-price="390"
+                            data-name="Саморезы универсальные">
+                            <article class="card h-100 shadow-sm"><img class="card-img-top" src="images/screws.svg"
+                                    alt="Саморезы универсальные">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2"><span class="badge text-bg-success">Крепёж</span> </div>
+                                    <h2 class="h5 card-title">Саморезы универсальные</h2>
+                                    <p class="card-text text-secondary">Оцинкованный крепёж</p>
+                                    <p class="mt-auto"><strong class="fs-4">390 ₽</strong> <small>/ 200 шт.</small></p>
+                                    <a class="btn btn-outline-success" href="product.html?id=screws">Подробнее</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div id="empty" class="alert alert-warning d-none">Товары не найдены.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="mt-5 py-4">
+        <div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 СтройФорма · Учебный
+                проект</span><a href="contacts.html">Контакты и доставка</a></div>
+    </footer>
+    <div class="modal fade" id="consultation" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="modalTitle">Консультация</h2><button class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">Укажите необходимый материал и объём в форме заявки.</div>
+                <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button><a
+                        class="btn btn-success" href="order.html">К заявке</a></div>
+            </div>
+        </div>
+    </div>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+body {
+    background: #f5f5ef;
+    color: #24382e
+}
+
+.navbar,
+footer {
+    background: #213c30;
+    color: #edf2e9
+}
+
+footer a {
+    color: #edf2e9
+}
+
+.hero {
+    background: #385745;
+    color: #fff
+}
+
+.card {
+    border-color: #dce2d7;
+    border-radius: 1rem;
+    overflow: hidden
+}
+
+.card-img-top {
+    aspect-ratio: 320/230;
+    object-fit: cover
+}
+
+.btn-success {
+    --bs-btn-bg: #385745;
+    --bs-btn-border-color: #385745;
+    --bs-btn-hover-bg: #243e30;
+    --bs-btn-hover-border-color: #243e30
+}
+
+.btn-outline-success {
+    --bs-btn-color: #385745;
+    --bs-btn-border-color: #385745;
+    --bs-btn-hover-bg: #385745;
+    --bs-btn-hover-border-color: #385745
+}
+
+a {
+    color: #385745
+}
+
+.nav-tabs .nav-link {
+    color: #385745
+}
+
+:focus-visible {
+    outline: 3px solid #b18445;
+    outline-offset: 3px
+}
+
+@media(max-width:575px) {
+    .hero h1 {
+        font-size: 2.5rem
+    }
+
+    .navbar-brand {
+        font-size: 1rem
+    }
+}
